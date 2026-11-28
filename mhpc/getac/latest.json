@@ -1,0 +1,12 @@
+{
+  "version": "1.0.1",
+  "notes": "MH-PC program 1.0.1 (built on Kuzo 0.2.14) - trial for the Getac, not for issue. Fix F1: each Stop judges only the recording made by its own Start. An empty recording (no records) is refused - \"No records - the wheel did not turn\" - nothing is accepted and the calibration stays as it was; an older recording is never evaluated in its place. Updates only from the MH-PC line \"getac\"; the installed Kuzo is not touched.",
+  "pub_date": "2026-11-28T21:01:08Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK3NIOW1LNFVXUURkVXJ2UEhuZHZmR1FGemM3ZU9vUGJ2aVZVelp1L2hXYVlDRER0KzJ3VkVwVnp5QmtRU1ZUVkQ5UnAxdzN1L2toaERRNnhKL0dEV01iZ2dDa014a0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk5NDgxCWZpbGU6S3V6by1NSC1QQy1URVNUXzEuMC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMQpjSUlRbWVEODg2Ym1acTN1OENob3dqK1VIQ0J0Mnl1dWNVWHk1K1ZUNEZMb2FKZGdkcFYrSDJ3QVc4dHVXc0ZyaVo0UWpXajRBckNRNzc1TVdJcytEZz09Cg==",
+      "url": "https://github.com/johnsonpinto-dev/acumen-releases/releases/download/mhpc-1.0.1/Kuzo-MH-PC-TEST_1.0.1_x64-setup.exe"
+    }
+  },
+  "withdrawn": []
+}

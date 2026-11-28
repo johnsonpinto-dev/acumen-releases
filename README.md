@@ -6,6 +6,7 @@ checks only its own:
 | Folder | Program |
 |---|---|
 | `kuzo/` | Kuzo Rope Assessment |
+| `mhpc/` | MH-PC program (Getac trial; line `getac`) |
 
 Inside a program's folder, each release line has one `latest.json`:
 
