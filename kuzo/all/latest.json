@@ -1,15 +1,15 @@
 {
-  "version": "0.2.14",
-  "notes": "Kuzo 0.2.14 (trial - not approved under PRO-AIC-0608 C1). Linking by hand on the trace: each file is a block on a strip from the datum - drag it back to back, into an overlap or away for a gap (it snaps to back to back and to a tape mark), flip it, or pick the same peak in both files and press Merge (peak-to-peak: not yet proven on two real recordings made with the 2 m overlap). The join view shows pass A above pass B on one scale; each pass has Kuzo's end-rise suggestion (now judged against the 3-13 m beside each end, within 3 m of it) and its own trims. Every move, merge, flip and trim is logged. New rope view: play along the rope, zoom in and out, a rope band coloured by LMA. Rope Record Checklist 1.7.0: no basic unit is not marked red; route 4, breaking force with its source and estimated delta-max are read; the installed-length check is a suggestion. Printed sheets numbered; threshold label shortened; time in a system dialog is not counted as a freeze; Run checks in a fixed group; older .slb ascending / descending suggestion.",
-  "pub_date": "2026-11-27T18:08:05Z",
+  "version": "0.2.19",
+  "notes": "Kuzo 0.2.19 (trial - not approved under PRO-AIC-0608 C1). A new screen in nine stages from Job to Report, with one list of what is still open (\"Needs me\"). Both recordings are picked in one go; Kuzo names pass A and pass B, lines them up and shows it with Keep / Undo. Review: answer each stop with Yes, Nothing here or Not a break; Play and the arrows stop at what you choose. Each rope end is answered by itself. One button makes the report. New client view and video. New Kuzo logo in the program; reports carry Acumen only. The checks have changed since 0.2.14: a rope checked again can give another figure or result, so do not mix the two versions in one job. The terms are asked again at the first start.",
+  "pub_date": "2026-12-15T20:01:12Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK3NIOW1LNFVXUU1HOVRnbVVXM2g2bm9CdGpFckhJRVlxcXFWNjdTVSsvbm1BdDJ1MEhJK2N4NUxxS2JxbzhYMzZ6OFI5REp3NzlVd2RHT21UL3Fzem9UbWsweXJYUlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODAyMTUzCWZpbGU6S3V6by1Sb3BlLUFzc2Vzc21lbnRfMC4yLjE0X2FhcmNoNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuMi4xNApPVXE3a0NrTC8ra1NrRmJkT2lxVDE4RFZIeUNHcVdoZE9FSGZKZEdYYnErZWdqODdMd254WE9vUSt0TXRnMEJobEN0TWEvVVh3eGdlcmhEOTd3ZStEUT09Cg==",
-      "url": "https://github.com/johnsonpinto-dev/acumen-releases/releases/download/kuzo-0.2.14/Kuzo-Rope-Assessment_0.2.14_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK3NIOW1LNFVXUUdzdXYxaUJTNy94d01HeStoWEZDSUFMYjVyd0ZuVTlob0xXSzU4RXJZK3VlREVlR09yS3l6MHFQdlZGTDJ2cFlwUytnMUxqbVRuOUh1bzR4QVMxRnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY0MDI3CWZpbGU6S3V6by1Sb3BlLUFzc2Vzc21lbnRfMC4yLjE5X2FhcmNoNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuMi4xOQowaFNYK2thNjg0VkY0bWwwN1Fxd3AxbXlZcTFlV0JaeFpMY2RzMHZQZWFKK1M1cjlWM3EyVVF4dDRLNWJnODNVem91dzhNa2dDQjAweEtQQVNRbVlDQT09Cg==",
+      "url": "https://github.com/johnsonpinto-dev/acumen-releases/releases/download/kuzo-0.2.19/Kuzo-Rope-Assessment_0.2.19_aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK3NIOW1LNFVXUUMwRHFMc0o3RksrZ25KVzhLd2h0bzdlS3ZscGNpL2VRRWhPeVlxa2p0eDFucGdVcGw4OEVVNVdabDNzTGd4VzVFMFM1TGwzcFo1R2xnMUNRZ0lnY1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODAyMTYxCWZpbGU6S3V6by1Sb3BlLUFzc2Vzc21lbnRfMC4yLjE0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTQKS0I1NVFtZVk5L3Rqd2Q1ZjVybnh6QzYvdFo2T0VIZ2UvTlg4ZVVSV3Exanc0K0NkTXJlV28vMkFGZzg1aHFqSVFOK3JnVVZ4NS9HVWt1YnVHcGQ4REE9PQo=",
-      "url": "https://github.com/johnsonpinto-dev/acumen-releases/releases/download/kuzo-0.2.14/Kuzo-Rope-Assessment_0.2.14_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK3NIOW1LNFVXUUZVZEZZNjJPcXhrQi93S2pwd21kZ0hBa1dHeWRRTlNaQTQ1QXdIYnY0QnMvR3JpV29KRTh0TzBYR0dMS1hWSU9rL0tSc3FLeXp1N1JXMnlUa2tCS2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY0MDI3CWZpbGU6S3V6by1Sb3BlLUFzc2Vzc21lbnRfMC4yLjE5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTkKY25vbWcvRE05YlVYVEZycm5rRlYvaXpDZHVsbjRKcnNSUFgwdlZkMkQvREhreEJtek50cGFDWk5LVmxqT0RTbTNud0tmRGxzVXBvMFBWc3JsclFVQ0E9PQo=",
+      "url": "https://github.com/johnsonpinto-dev/acumen-releases/releases/download/kuzo-0.2.19/Kuzo-Rope-Assessment_0.2.19_x64-setup.exe"
     }
   },
   "withdrawn": []
