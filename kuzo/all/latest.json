@@ -1,15 +1,15 @@
 {
-  "version": "0.2.19",
-  "notes": "Kuzo 0.2.19 (trial - not approved under PRO-AIC-0608 C1). A new screen in nine stages from Job to Report, with one list of what is still open (\"Needs me\"). Both recordings are picked in one go; Kuzo names pass A and pass B, lines them up and shows it with Keep / Undo. Review: answer each stop with Yes, Nothing here or Not a break; Play and the arrows stop at what you choose. Each rope end is answered by itself. One button makes the report. New client view and video. New Kuzo logo in the program; reports carry Acumen only. The checks have changed since 0.2.14: a rope checked again can give another figure or result, so do not mix the two versions in one job. The terms are asked again at the first start.",
-  "pub_date": "2026-12-15T20:01:12Z",
+  "version": "0.2.20",
+  "notes": "Kuzo 0.2.20 (trial - not approved under PRO-AIC-0608 C1). Corrections to 0.2.19; no rating rule, limit or method has changed. \"Line up again\" moves pass B on the graph at once. \"Nothing here\" no longer brings up a new stop beside it, and a comment never becomes a stop. One Undo takes back a changed answer. Saving the job keeps what you confirmed. A new assessment starts without the last job's rope end answers and reviewer. A saved job opened again no longer draws the LMA line slightly too high. New: the mouse and key actions under the graph and in Help, and a Box zoom button that stays on.",
+  "pub_date": "2026-12-17T09:16:17Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK3NIOW1LNFVXUUdzdXYxaUJTNy94d01HeStoWEZDSUFMYjVyd0ZuVTlob0xXSzU4RXJZK3VlREVlR09yS3l6MHFQdlZGTDJ2cFlwUytnMUxqbVRuOUh1bzR4QVMxRnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY0MDI3CWZpbGU6S3V6by1Sb3BlLUFzc2Vzc21lbnRfMC4yLjE5X2FhcmNoNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuMi4xOQowaFNYK2thNjg0VkY0bWwwN1Fxd3AxbXlZcTFlV0JaeFpMY2RzMHZQZWFKK1M1cjlWM3EyVVF4dDRLNWJnODNVem91dzhNa2dDQjAweEtQQVNRbVlDQT09Cg==",
-      "url": "https://github.com/johnsonpinto-dev/acumen-releases/releases/download/kuzo-0.2.19/Kuzo-Rope-Assessment_0.2.19_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK3NIOW1LNFVXUUo3aitGeXF2R1E5bU9SSzV2eC91UHlPQTFqVjcxMGFlMnpPSzV3SDU4WlpFNEJKUThKbDloNGVEOFlKRU1VRUVXZ1RFZ0F1WHFSek9aREtPeWtiL2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk3MjQ1CWZpbGU6S3V6by1Sb3BlLUFzc2Vzc21lbnRfMC4yLjIwX2FhcmNoNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuMi4yMApoWnlxV1c4MmhncXNnMUFuRzJBYUZzVElYVUNNL2kybGlMTGFNMWMzU2NuWURnVUkwSU56cXcvd3o3QmxNcDZORlZMTUtxM0h6RncrV21YZDRmUDdDdz09Cg==",
+      "url": "https://github.com/johnsonpinto-dev/acumen-releases/releases/download/kuzo-0.2.20/Kuzo-Rope-Assessment_0.2.20_aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK3NIOW1LNFVXUUZVZEZZNjJPcXhrQi93S2pwd21kZ0hBa1dHeWRRTlNaQTQ1QXdIYnY0QnMvR3JpV29KRTh0TzBYR0dMS1hWSU9rL0tSc3FLeXp1N1JXMnlUa2tCS2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY0MDI3CWZpbGU6S3V6by1Sb3BlLUFzc2Vzc21lbnRfMC4yLjE5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTkKY25vbWcvRE05YlVYVEZycm5rRlYvaXpDZHVsbjRKcnNSUFgwdlZkMkQvREhreEJtek50cGFDWk5LVmxqT0RTbTNud0tmRGxzVXBvMFBWc3JsclFVQ0E9PQo=",
-      "url": "https://github.com/johnsonpinto-dev/acumen-releases/releases/download/kuzo-0.2.19/Kuzo-Rope-Assessment_0.2.19_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK3NIOW1LNFVXUUtXTXRtbGFJdDdFb1gvazVCRmN1ZGNmWEJXVERQbE9xWU9MdXFBVTV0RnRkTnRkalp0WTZ1d212MlB3aTVmRlc5eDdUWDlDM1pHZjZ0anVpejMxUnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk3MjQ1CWZpbGU6S3V6by1Sb3BlLUFzc2Vzc21lbnRfMC4yLjIwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMjAKT25WdjRWN01oRm1oNE9xOWtnRWdSajBzKzZEOUpJOGxOWWZqaWFIUlNrYUNnVU5ITUVNNm9kbmkydzBic0F6TVl6b2tTM0RsdDEwazE0MzZ4eXljQ3c9PQo=",
+      "url": "https://github.com/johnsonpinto-dev/acumen-releases/releases/download/kuzo-0.2.20/Kuzo-Rope-Assessment_0.2.20_x64-setup.exe"
     }
   },
   "withdrawn": []
