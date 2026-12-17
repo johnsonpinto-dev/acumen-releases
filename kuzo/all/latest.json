@@ -1,15 +1,15 @@
 {
-  "version": "0.2.20",
-  "notes": "Kuzo 0.2.20 (trial - not approved under PRO-AIC-0608 C1). Corrections to 0.2.19; no rating rule, limit or method has changed. \"Line up again\" moves pass B on the graph at once. \"Nothing here\" no longer brings up a new stop beside it, and a comment never becomes a stop. One Undo takes back a changed answer. Saving the job keeps what you confirmed. A new assessment starts without the last job's rope end answers and reviewer. A saved job opened again no longer draws the LMA line slightly too high. New: the mouse and key actions under the graph and in Help, and a Box zoom button that stays on.",
-  "pub_date": "2026-12-17T09:16:17Z",
+  "version": "0.2.21",
+  "notes": "Kuzo 0.2.21 (trial - not approved under PRO-AIC-0608 C1). The README and terms are now version 1.0 and no longer marked as a draft; the wording has not changed. They are asked once again at the first start. Nothing else has changed since 0.2.20.",
+  "pub_date": "2026-12-17T11:36:19Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK3NIOW1LNFVXUUo3aitGeXF2R1E5bU9SSzV2eC91UHlPQTFqVjcxMGFlMnpPSzV3SDU4WlpFNEJKUThKbDloNGVEOFlKRU1VRUVXZ1RFZ0F1WHFSek9aREtPeWtiL2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk3MjQ1CWZpbGU6S3V6by1Sb3BlLUFzc2Vzc21lbnRfMC4yLjIwX2FhcmNoNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuMi4yMApoWnlxV1c4MmhncXNnMUFuRzJBYUZzVElYVUNNL2kybGlMTGFNMWMzU2NuWURnVUkwSU56cXcvd3o3QmxNcDZORlZMTUtxM0h6RncrV21YZDRmUDdDdz09Cg==",
-      "url": "https://github.com/johnsonpinto-dev/acumen-releases/releases/download/kuzo-0.2.20/Kuzo-Rope-Assessment_0.2.20_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK3NIOW1LNFVXUVAxNHVEYjZhTnYwMmYzTStzNWQyZXZISHp3dGpvQjBlWnFWbTF5ZkxGTk11ZFVKUGV1cEk3MkpvSEtxdFY0VFB4STgycjBpTU1LbHB5clhTSzJWZnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTAxMTU0CWZpbGU6S3V6by1Sb3BlLUFzc2Vzc21lbnRfMC4yLjIxX2FhcmNoNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuMi4yMQpCTmdPOUhWL0FWYklzN3V1eWplYjdIWTNJZEN4WWpXRVBFOGdKb2dQQzVVc3BwSDIrMkVZeDg3TTNQMnB0VlpJUFZPMWptSUhxeTc5aFhkQnhSaW5DUT09Cg==",
+      "url": "https://github.com/johnsonpinto-dev/acumen-releases/releases/download/kuzo-0.2.21/Kuzo-Rope-Assessment_0.2.21_aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK3NIOW1LNFVXUUtXTXRtbGFJdDdFb1gvazVCRmN1ZGNmWEJXVERQbE9xWU9MdXFBVTV0RnRkTnRkalp0WTZ1d212MlB3aTVmRlc5eDdUWDlDM1pHZjZ0anVpejMxUnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk3MjQ1CWZpbGU6S3V6by1Sb3BlLUFzc2Vzc21lbnRfMC4yLjIwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMjAKT25WdjRWN01oRm1oNE9xOWtnRWdSajBzKzZEOUpJOGxOWWZqaWFIUlNrYUNnVU5ITUVNNm9kbmkydzBic0F6TVl6b2tTM0RsdDEwazE0MzZ4eXljQ3c9PQo=",
-      "url": "https://github.com/johnsonpinto-dev/acumen-releases/releases/download/kuzo-0.2.20/Kuzo-Rope-Assessment_0.2.20_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK3NIOW1LNFVXUUt3TlNFckNyL1UvS0p6c0Rlb0YxaTdYampJckcwTWhkUTE1dVY3U3l1ekdoMVhXUmxlM2RGU2F4UEp3WWxxc3RzSDBRUWVmVmNNcVcwdDFkRkt4L2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTAxMTU0CWZpbGU6S3V6by1Sb3BlLUFzc2Vzc21lbnRfMC4yLjIxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMjEKcGtDK21rRVppWkpaa08rN0Zsd0VhbDlWR1IvRUpMVlNFU1NHSmxqT2kxL2Rwald3NG85bnFUTVpQMXBWaml5ay8vNm1velROZ1Q3UTN4WGgwbDIzREE9PQo=",
+      "url": "https://github.com/johnsonpinto-dev/acumen-releases/releases/download/kuzo-0.2.21/Kuzo-Rope-Assessment_0.2.21_x64-setup.exe"
     }
   },
   "withdrawn": []
